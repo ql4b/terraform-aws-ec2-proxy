@@ -1,3 +1,8 @@
+## <small>3.1.6 (2026-12-15)</small>
+
+* docs: auto-update terraform-docs ([d58944a](https://github.com/ql4b/terraform-aws-ec2-proxy/commit/d58944a))
+* build: bump hashicorp/aws from 6.70.0 to 6.75.0 (#29) ([652394d](https://github.com/ql4b/terraform-aws-ec2-proxy/commit/652394d)), closes [#29](https://github.com/ql4b/terraform-aws-ec2-proxy/issues/29)
+
 ## <small>3.1.5 (2026-10-27)</small>
 
 * fix: declare least-privilege token permissions in caller workflow (#24) ([253f77e](https://github.com/ql4b/terraform-aws-ec2-proxy/commit/253f77e)), closes [#24](https://github.com/ql4b/terraform-aws-ec2-proxy/issues/24)
