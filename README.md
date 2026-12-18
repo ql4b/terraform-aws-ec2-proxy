@@ -2,6 +2,8 @@
 
 Disposable EC2-based HTTP proxy for IP diversification. Runs a Squid forward proxy on a single-instance Auto Scaling Group, so the proxy can recycle to a fresh public IP without any Terraform state drift.
 
+Companion post: [Disposable Cloud Proxies in One Command](https://cloudless.sh/log/disposable-cloud-proxies-terraform/) on the cloudless blog: how the module gives you a fresh IP address with a single `terraform apply`, and why you'd want one.
+
 > **v3 is a breaking redesign.** The proxy is now managed by an Auto Scaling Group instead of a standalone instance. Spot support and the `use_asg` flag were removed, and the `public_ip` / `instance_id` / `proxy_url` / `is_spot` outputs no longer exist (the running instance is dynamic — resolve it live by tag). If you depend on the previous behavior, pin `version = "~> 2.5"`.
 
 ## Why an ASG?
@@ -336,3 +338,5 @@ Approximate cost for an on-demand `t4g.nano` in `us-east-1`: **~$0.0042/hour** (
 ## License
 
 Apache 2.0 — see [LICENCE](LICENCE) for details.
+
+<img src="https://ql4b.net/p.gif?s=readme&i=terraform-aws-ec2-proxy" width="1" height="1" alt="">
