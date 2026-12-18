@@ -1,3 +1,7 @@
+## <small>3.1.7 (2026-12-18)</small>
+
+* fix(readme): link the companion blog post and add the view pixel (#30) ([14a78d4](https://github.com/ql4b/terraform-aws-ec2-proxy/commit/14a78d4)), closes [#30](https://github.com/ql4b/terraform-aws-ec2-proxy/issues/30)
+
 ## <small>3.1.6 (2026-12-15)</small>
 
 * docs: auto-update terraform-docs ([d58944a](https://github.com/ql4b/terraform-aws-ec2-proxy/commit/d58944a))
